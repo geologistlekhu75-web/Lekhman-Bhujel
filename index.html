@@ -1,0 +1,565 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Geologist Lekhman Bhujel | Hydropower Geologist</title>
+
+<meta name="description" content="Official professional portfolio of Geologist Lekhman Bhujel, Hydropower and Engineering Geologist from Nepal.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081522;
+    color: white;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background: #0d2030;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #263e50;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #42d6ae;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul a:hover {
+    color: #42d6ae;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+}
+
+/* HERO */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero h4 {
+    color: #42d6ae;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #42d6ae;
+}
+
+.hero p {
+    color: #bdcbd5;
+    margin-bottom: 25px;
+}
+
+.profile-img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border: 5px solid #42d6ae;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px #000;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #42d6ae;
+    color: #081522;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+/* SECTIONS */
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #42d6ae;
+}
+
+.section-title p {
+    color: #bdcbd5;
+}
+
+.box {
+    background: #102536;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #263e50;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 30px;
+}
+
+.box p {
+    color: #bdcbd5;
+    margin-bottom: 10px;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: #102536;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263e50;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #42d6ae;
+}
+
+.service-card h3 {
+    color: #42d6ae;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #bdcbd5;
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+/* EXPERIENCE */
+.experience-box {
+    background: #102536;
+    padding: 30px;
+    border-left: 5px solid #42d6ae;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.experience-box h3 {
+    color: #42d6ae;
+}
+
+.experience-box p {
+    color: #bdcbd5;
+}
+
+/* CONTACT */
+.contact-box {
+    text-align: center;
+    background: #102536;
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+.contact-box p {
+    margin: 12px 0;
+    color: #bdcbd5;
+}
+
+.contact-box a {
+    color: #42d6ae;
+    text-decoration: none;
+}
+
+.social-links {
+    margin-top: 25px;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 5px;
+    border: 1px solid #42d6ae;
+    border-radius: 7px;
+}
+
+.social-links a:hover {
+    background: #42d6ae;
+    color: #081522;
+}
+
+/* FOOTER */
+footer {
+    background: #0d2030;
+    text-align: center;
+    padding: 20px;
+    color: #a9bac8;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #0d2030;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 240px;
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<div class="container">
+<nav>
+
+<div class="logo">Geologist Lekhman Bhujel</div>
+
+<button class="menu-btn" id="menuBtn">☰</button>
+
+<ul id="navMenu">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</div>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div>
+<h4>WELCOME TO MY PROFESSIONAL WEBSITE</h4>
+
+<h1>
+Geologist <br>
+<span>Lekhman Bhujel</span>
+</h1>
+
+<h3>Hydropower & Engineering Geologist</h3>
+
+<p>
+An Engineering Geologist with professional experience
+in hydropower projects, underground tunnel excavation,
+geological mapping, site supervision and geotechnical
+investigation.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+<a href="#about" class="btn">About Me</a>
+</div>
+
+<div style="text-align:center;">
+<img src="Image.Jpg"
+alt="Geologist Lekhman Bhujel"
+class="profile-img">
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+
+<div class="section-title">
+<h2>About Me</h2>
+<p>Professional Profile</p>
+</div>
+
+<div class="about-content">
+
+<div class="box">
+<h3 style="color:#42d6ae;">Who Am I?</h3><br>
+
+<p>
+I am Lekhman Bhujel, a Hydropower and Engineering
+Geologist from Sundarbazar-9, Lamjung, Nepal.
+
+I have been working in hydropower projects as an
+Engineering Geologist since 2022.
+
+My professional interests include engineering geology,
+underground tunnel construction, geological mapping,
+rock mass characterization and geotechnical investigation.
+
+I also have experience preparing geological and
+engineering geological maps using ArcGIS and AutoCAD.
+</p>
+</div>
+
+<div class="box">
+<h3 style="color:#42d6ae;">Personal Information</h3><br>
+
+<p><strong>Name:</strong> Lekhman Bhujel</p>
+<p><strong>Address:</strong> Sundarbazar-9, Lamjung, Nepal</p>
+<p><strong>Profession:</strong> Hydropower Geologist</p>
+<p><strong>Experience:</strong> Since 2022</p>
+<p><strong>Membership:</strong> Nepal Geological Society</p>
+<p><strong>Email:</strong> geologistlekhman@gmail.com</p>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+
+<div class="section-title">
+<h2>My Professional Services</h2>
+<p>Geological and Engineering Geological Services</p>
+</div>
+
+<div class="services">
+
+<div class="service-card">
+<div class="icon">⛰️</div>
+<h3>Hydropower Geology</h3>
+<p>Geological assessment and engineering geological support for hydropower projects.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">📍</div>
+<h3>Site Selection</h3>
+<p>Geological evaluation and site selection for hydropower project components.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🏗️</div>
+<h3>Site Supervision</h3>
+<p>Geological supervision and monitoring of hydropower construction activities.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🚇</div>
+<h3>Tunnel Face Mapping</h3>
+<p>Geological face mapping and rock mass characterization of underground tunnels.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🗺️</div>
+<h3>Geological Mapping</h3>
+<p>Preparation of geological and engineering geological maps for hydropower and mining areas.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">💻</div>
+<h3>GIS and AutoCAD</h3>
+<p>Geological mapping and technical drawings using ArcGIS and AutoCAD software.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="container">
+
+<div class="section-title">
+<h2>Professional Experience & Achievements</h2>
+<p>My Career Highlights</p>
+</div>
+
+<div class="experience-box">
+<h3>Engineering Geologist</h3>
+<p>Working in hydropower projects as an Engineering Geologist since 2022.</p>
+</div>
+
+<div class="experience-box">
+<h3>Member – Nepal Geological Society</h3>
+<p>Professional membership in the Nepal Geological Society.</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact Me</h2>
+<p>Let's Connect Professionally</p>
+</div>
+
+<div class="contact-box">
+
+<h2 style="color:#42d6ae;">
+Geologist Lekhman Bhujel
+</h2>
+
+<p>Hydropower Geologist | Engineering Geologist</p>
+
+<p>
+Email:
+<a href="mailto:geologistlekhman@gmail.com">
+geologistlekhman@gmail.com
+</a>
+</p>
+
+<p>Location: Sundarbazar-9, Lamjung, Nepal</p>
+
+<div class="social-links">
+
+<a href="https://facebook.com/Lekhman.bhujel"
+target="_blank" rel="noopener noreferrer">Facebook</a>
+
+<a href="https://www.linkedin.com/in/l-bhujel075"
+target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+<a href="mailto:geologistlekhman@gmail.com">Email Me</a>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>
+© <span id="year"></span> Geologist Lekhman Bhujel.
+All Rights Reserved.
+</p>
+<p>Professional Portfolio | Hydropower Geology</p>
+</footer>
+
+<script>
+
+// Mobile navigation
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+menuBtn.addEventListener("click", function() {
+    navMenu.classList.toggle("active");
+
+    menuBtn.textContent =
+    navMenu.classList.contains("active") ? "✕" : "☰";
+});
+
+// Close mobile menu after selecting a link
+document.querySelectorAll("#navMenu a").forEach(link => {
+    link.addEventListener("click", function() {
+        navMenu.classList.remove("active");
+        menuBtn.textContent = "☰";
+    });
+});
+
+// Current year
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
